@@ -5,6 +5,11 @@ several properties, and surfaces it three ways: a **progressive web app**
 with live readings, interactive charts and push alerts; a Discord bot; and a
 plain CSV.
 
+The readings also feed a wall display:
+[remarkable-wall-dashboard](https://github.com/zandaulion/remarkable-wall-dashboard)
+turns a reMarkable 2 into a cordless e-ink dashboard. It reads `/api/now` and
+`/api/history` as an invited device, so it shows the same alerts as the app.
+
 
 ## Choose a setup
 
