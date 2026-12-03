@@ -29,7 +29,7 @@ from .db import connect
 
 log = logging.getLogger("thermo.alerts")
 
-COLD_C = float(os.getenv("ALERT_COLD_C", "8"))
+COLD_C = float(os.getenv("ALERT_COLD_C", "5"))
 HOT_C = float(os.getenv("ALERT_HOT_C", "30"))
 STUCK_HOURS = float(os.getenv("ALERT_STUCK_HOURS", "6"))
 SILENT_MINUTES = int(os.getenv("ALERT_SILENT_MINUTES", "90"))

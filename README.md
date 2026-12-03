@@ -97,7 +97,7 @@ half of the value; the useful half is being told **without asking**:
 
 | Alert | Why it earns a notification |
 |---|---|
-| below `ALERT_COLD_C` (8°C) | an unheated property in winter is a burst-pipe risk, and nobody is there to notice |
+| below `ALERT_COLD_C` (5°C) | an unheated property in winter is a burst-pipe risk, and nobody is there to notice |
 | heating on for `ALERT_STUCK_HOURS` (6h) | a stuck relay or a door left open, costing money quietly |
 | silent for `ALERT_SILENT_MINUTES` (90) | a sensor that stops reporting looks exactly like "everything is fine" — the dangerous failure |
 | battery below `ALERT_BATTERY_PCT` (15%) | a flat battery *becomes* a silent sensor, at a property nobody is visiting |
