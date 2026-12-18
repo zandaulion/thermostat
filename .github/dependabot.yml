@@ -4,7 +4,8 @@ version: 2
 updates:
 - package-ecosystem: docker
   assignees: ["zandaulion"]
-  directory: /
+  # deploy/Containerfile is the image that runs; the root Dockerfile is the old compose setup.
+  directories: ["/", "/deploy"]
   schedule:
     interval: weekly
   open-pull-requests-limit: 3
